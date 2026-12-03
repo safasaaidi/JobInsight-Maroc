@@ -1,0 +1,29 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "type": "java",
+            "name": "GoldJob",
+            "request": "launch",
+            "mainClass": "ma.jobinsight.GoldJob",
+            "projectName": "spark-jobs",
+            "vmArgs": "--add-exports=java.base/sun.nio.ch=ALL-UNNAMED --add-opens=java.base/java.nio=ALL-UNNAMED"
+        },
+        {
+            "type": "java",
+            "name": "ValidateSilver",
+            "request": "launch",
+            "mainClass": "ma.jobinsight.ValidateSilver",
+            "projectName": "spark-jobs",
+            "vmArgs": "--add-exports=java.base/sun.nio.ch=ALL-UNNAMED --add-opens=java.base/java.nio=ALL-UNNAMED"
+        },
+        {
+            "type": "java",
+            "name": "Run CleanJob",
+            "request": "launch",
+            "mainClass": "ma.jobinsight.CleanJob",
+            "projectName": "spark-jobs",
+            "vmArgs": "--add-exports=java.base/sun.nio.ch=ALL-UNNAMED --add-opens=java.base/java.nio=ALL-UNNAMED"
+        }
+    ]
+}
