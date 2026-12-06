@@ -3,6 +3,14 @@
     "configurations": [
         {
             "type": "java",
+            "name": "ValidateGold",
+            "request": "launch",
+            "mainClass": "ma.jobinsight.ValidateGold",
+            "projectName": "spark-jobs",
+            "vmArgs": "--add-exports=java.base/sun.nio.ch=ALL-UNNAMED --add-opens=java.base/java.nio=ALL-UNNAMED"        
+        },
+        {
+            "type": "java",
             "name": "GoldJob",
             "request": "launch",
             "mainClass": "ma.jobinsight.GoldJob",
