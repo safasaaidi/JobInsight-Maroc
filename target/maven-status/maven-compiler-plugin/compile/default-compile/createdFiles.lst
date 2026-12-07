@@ -1,1 +1,6 @@
+ma\jobinsight\GoldJob.class
+ma\jobinsight\ValidateGold.class
+ma\jobinsight\ValidateSilver.class
 ma\jobinsight\CleanJob.class
+ma\jobinsight\KafkaStreamingJob.class
+ma\jobinsight\KafkaProducerJob.class

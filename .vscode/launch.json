@@ -3,11 +3,27 @@
     "configurations": [
         {
             "type": "java",
+            "name": "KafkaStreamingJob",
+            "request": "launch",
+            "mainClass": "ma.jobinsight.KafkaStreamingJob",
+            "projectName": "spark-jobs",
+            "vmArgs": "--add-exports=java.base/sun.nio.ch=ALL-UNNAMED --add-opens=java.base/java.nio=ALL-UNNAMED"
+        },
+        {
+            "type": "java",
+            "name": "KafkaProducerJob",
+            "request": "launch",
+            "mainClass": "ma.jobinsight.KafkaProducerJob",
+            "projectName": "spark-jobs",
+            "vmArgs": "--add-exports=java.base/sun.nio.ch=ALL-UNNAMED --add-opens=java.base/java.nio=ALL-UNNAMED"
+        },
+        {
+            "type": "java",
             "name": "ValidateGold",
             "request": "launch",
             "mainClass": "ma.jobinsight.ValidateGold",
             "projectName": "spark-jobs",
-            "vmArgs": "--add-exports=java.base/sun.nio.ch=ALL-UNNAMED --add-opens=java.base/java.nio=ALL-UNNAMED"        
+            "vmArgs": "--add-exports=java.base/sun.nio.ch=ALL-UNNAMED --add-opens=java.base/java.nio=ALL-UNNAMED"
         },
         {
             "type": "java",
